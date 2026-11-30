@@ -23,7 +23,7 @@ def ve20(vent):
    img120.place(x= 436, y= 40)
 
 
-   imagen = Image.open("descarga.png")
+   imagen = Image.open("grafico_canasta_ene_jul_2020.png")
    imagen = imagen.resize((340, 220))
 
    img1 = ImageTk.PhotoImage(imagen)
@@ -72,7 +72,7 @@ def ve22(vent):
    img122.place(x= 436, y= 40)
 
 
-   imagen = Image.open("descarga.png")
+   imagen = Image.open("grafico_canasta_ene_jul_2022.png")
    imagen = imagen.resize((340, 220))
 
    img1 = ImageTk.PhotoImage(imagen)
@@ -121,7 +121,7 @@ def ve24(vent):
    img124.place(x= 436, y= 40)
 
 
-   imagen = Image.open("descarga.png")
+   imagen = Image.open("grafico_canasta_ene_jul_2024.png")
    imagen = imagen.resize((340, 220))
 
    img1 = ImageTk.PhotoImage(imagen)
@@ -170,7 +170,7 @@ def ve26(vent):
    img126.place(x= 436, y= 40)
 
 
-   imagen = Image.open("descarga.png")
+   imagen = Image.open("grafico_canasta_ene_jul_2026.png")
    imagen = imagen.resize((340, 220))
 
    img1 = ImageTk.PhotoImage(imagen)
