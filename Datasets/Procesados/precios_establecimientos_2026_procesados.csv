@@ -1,0 +1,601 @@
+id,producto,presentacion,precio,mes,anio,establecimiento,periodo
+442,aceite crisol,envase 16 oz,94.72,7,2026,almacenes,2026-07-01
+457,aceite crisol,envase 8 oz,49.48,7,2026,almacenes,2026-07-01
+454,agua envase,16 oz unidad,13.8,7,2026,almacenes,2026-07-01
+429,ajo super selecto,libra,135.83,7,2026,almacenes,2026-07-01
+430,arenque con espinas,libra,198.41,7,2026,almacenes,2026-07-01
+451,arroz campo,libra,49.32,7,2026,almacenes,2026-07-01
+449,arroz selecto la garza,libra,44.59,7,2026,almacenes,2026-07-01
+438,arroz selecto pimco,libra,40.0,7,2026,almacenes,2026-07-01
+453,avena quaker,funda 618 g,92.46,7,2026,almacenes,2026-07-01
+448,azúcar blanca,libra,41.8,7,2026,almacenes,2026-07-01
+462,azúcar crema,libra,34.16,7,2026,almacenes,2026-07-01
+428,bacalao con espinas noruego,libra,255.45,7,2026,almacenes,2026-07-01
+456,cebolla roja,libra,51.8,7,2026,almacenes,2026-07-01
+441,chocolate embajador,caja 10 unidad,112.48,7,2026,almacenes,2026-07-01
+459,espaguetis milano,funda 400 g,43.17,7,2026,almacenes,2026-07-01
+435,habichuelas blancas,libra,63.11,7,2026,almacenes,2026-07-01
+434,habichuelas negras,libra,49.24,7,2026,almacenes,2026-07-01
+431,habichuelas pinta,libra,48.72,7,2026,almacenes,2026-07-01
+436,habichuelas rojas,libra,72.83,7,2026,almacenes,2026-07-01
+432,habichuelas yacomelo,libra,67.61,7,2026,almacenes,2026-07-01
+452,harina blanca trigo,libra,30.64,7,2026,almacenes,2026-07-01
+443,harina de maíz mazorca,funda 14 oz,25.52,7,2026,almacenes,2026-07-01
+437,leche en polvo milex,sobre 125 g,86.18,7,2026,almacenes,2026-07-01
+455,leche líquida evaporada carnation,lata 136 ml,58.59,7,2026,almacenes,2026-07-01
+463,leche líquida evaporada carnation,lata 312 ml,72.6,7,2026,almacenes,2026-07-01
+440,leche líquida listamilk,litro,85.28,7,2026,almacenes,2026-07-01
+446,maizena,caja 95 g,33.25,7,2026,almacenes,2026-07-01
+447,margarina manicera,tarro 15 oz,108.9,7,2026,almacenes,2026-07-01
+465,maíz la famosa sin coco,lata 15 oz,84.6,7,2026,almacenes,2026-07-01
+444,pasta de tomate victorina,lata 900 g,187.0,7,2026,almacenes,2026-07-01
+458,pasta de tomate victorina,sobre 57 g.,15.13,7,2026,almacenes,2026-07-01
+445,queso amarillo,libra,188.42,7,2026,almacenes,2026-07-01
+427,queso blanco,libra,149.06,7,2026,almacenes,2026-07-01
+464,salami chef,libra,144.5,7,2026,almacenes,2026-07-01
+461,salami mallita induveca,libra,144.09,7,2026,almacenes,2026-07-01
+450,sardina paco fish roja en salsa de tomate,lata7.6 oz/ 215 g.,66.57,7,2026,almacenes,2026-07-01
+460,sobre de sopa maggi,unidad,38.36,7,2026,almacenes,2026-07-01
+439,sopita maggi,caja 12 unidades,103.61,7,2026,almacenes,2026-07-01
+433,vinagre constanza,envase 17.5 oz,33.58,7,2026,almacenes,2026-07-01
+515,aceite de soya crisol,envase 64 oz,330.79,7,2026,colmados,2026-07-01
+517,aceite de soya crisol,envase 8 oz,56.34,7,2026,colmados,2026-07-01
+513,ajo super selecto,libra,170.0,7,2026,colmados,2026-07-01
+526,arroz al granel,libra,40.58,7,2026,colmados,2026-07-01
+529,azúcar crema,libra,39.88,7,2026,colmados,2026-07-01
+519,bacalao con espinas noruego,libra,285.83,7,2026,colmados,2026-07-01
+532,chocolate embajador,unidad,14.8,7,2026,colmados,2026-07-01
+518,chuleta ahumada,libra,146.28,7,2026,colmados,2026-07-01
+523,guandules la famosa sin coco,lata 15 oz,114.7,7,2026,colmados,2026-07-01
+528,habichuelas pintas,libra,65.72,7,2026,colmados,2026-07-01
+520,habichuelas rojas,libra,81.96,7,2026,colmados,2026-07-01
+534,huevos económico sin marca,unidad,7.62,7,2026,colmados,2026-07-01
+525,leche en polvo milex,sobre 125 g,99.38,7,2026,colmados,2026-07-01
+516,leche líquida evaporada carnation,lata 312 ml,84.7,7,2026,colmados,2026-07-01
+535,leche líquida listamilk rica,litro,96.5,7,2026,colmados,2026-07-01
+527,pasta de tomate,lata 8 oz.,59.35,7,2026,colmados,2026-07-01
+521,pasta de tomate victorina,sobre 57 g.,16.26,7,2026,colmados,2026-07-01
+533,plátano verde,unidad,28.3,7,2026,colmados,2026-07-01
+514,queso amarillo,libra,211.46,7,2026,colmados,2026-07-01
+512,queso blanco de freír,libra,174.29,7,2026,colmados,2026-07-01
+524,sal molida refrisal,funda 454 g,15.92,7,2026,colmados,2026-07-01
+531,sopita maggi,unidad,9.41,7,2026,colmados,2026-07-01
+522,yuca,libra,43.03,7,2026,colmados,2026-07-01
+530,zanahoria,libra,45.45,7,2026,colmados,2026-07-01
+337,aguacate,unidad,47.14,7,2026,mercados,2026-07-01
+324,ajo primera,libra,125.0,7,2026,mercados,2026-07-01
+314,ají cubanela verde,libra,50.71,7,2026,mercados,2026-07-01
+333,ají morrón,libra,63.57,7,2026,mercados,2026-07-01
+311,apio,libra,38.57,7,2026,mercados,2026-07-01
+334,arroz selecto,libra,36.57,7,2026,mercados,2026-07-01
+340,arroz superior,libra,33.83,7,2026,mercados,2026-07-01
+330,batata blanca,libra,22.86,7,2026,mercados,2026-07-01
+323,brócolis,libra,57.14,7,2026,mercados,2026-07-01
+318,cebolla amarilla importada,libra,48.57,7,2026,mercados,2026-07-01
+322,cebolla roja,libra,50.71,7,2026,mercados,2026-07-01
+307,cereza,lata 4 kilo,255.0,7,2026,mercados,2026-07-01
+303,espinaca,paq. grande,145.0,7,2026,mercados,2026-07-01
+321,habichuela blanca importada,libra,56.43,7,2026,mercados,2026-07-01
+317,habichuela roja josé beta,libra,75.71,7,2026,mercados,2026-07-01
+338,mango,unidad,21.67,7,2026,mercados,2026-07-01
+341,maíz amarillo,libra,25.0,7,2026,mercados,2026-07-01
+327,melón cantaloupe grande,unidad,83.33,7,2026,mercados,2026-07-01
+309,melón cantaloupe mediano,unidad,57.14,7,2026,mercados,2026-07-01
+329,molondrón,libra,40.71,7,2026,mercados,2026-07-01
+336,pepino,unidad,20.71,7,2026,mercados,2026-07-01
+313,piña grande,unidad,112.5,7,2026,mercados,2026-07-01
+305,piña mediana,unidad,77.86,7,2026,mercados,2026-07-01
+332,plátano fhia - 20,unidad,8.25,7,2026,mercados,2026-07-01
+342,plátano grande,unidad,25.71,7,2026,mercados,2026-07-01
+306,puerro,paq. grande,124.29,7,2026,mercados,2026-07-01
+319,res pecho con hueso,libra,159.29,7,2026,mercados,2026-07-01
+312,res rotí con hueso,libra,212.14,7,2026,mercados,2026-07-01
+310,sandía grande,unidad,292.86,7,2026,mercados,2026-07-01
+304,sandía mediana,unidad,200.0,7,2026,mercados,2026-07-01
+302,sandía pequeña,unidad,121.43,7,2026,mercados,2026-07-01
+328,tomate bugalú,libra,28.14,7,2026,mercados,2026-07-01
+325,tomate ensalada,libra,38.57,7,2026,mercados,2026-07-01
+308,vainita larga,libra,56.0,7,2026,mercados,2026-07-01
+339,yautía amarilla,libra,80.43,7,2026,mercados,2026-07-01
+326,yautía blanca,libra,77.86,7,2026,mercados,2026-07-01
+320,yautía coco,libra,47.86,7,2026,mercados,2026-07-01
+335,yuca,libra,39.29,7,2026,mercados,2026-07-01
+331,zapote mediano,unidad,27.86,7,2026,mercados,2026-07-01
+316,ñame americano,libra,81.0,7,2026,mercados,2026-07-01
+315,ñame mina,libra,87.14,7,2026,mercados,2026-07-01
+14,aceite de oliva figaro,envase 250 ml,363.66,7,2026,supermercados grandes,2026-07-01
+6,aceite de oliva goya,envase 250 ml,378.28,7,2026,supermercados grandes,2026-07-01
+73,aceite de soya,envase 900 ml,129.23,7,2026,supermercados grandes,2026-07-01
+1,aceite de soya crisol,galón 128 oz,656.9,7,2026,supermercados grandes,2026-07-01
+2,aceite de soya crisol,galón 64 oz,369.32,7,2026,supermercados grandes,2026-07-01
+11,aceite de soya crisol,envase 16 oz,92.8,7,2026,supermercados grandes,2026-07-01
+12,agua,envase 5 litros,108.82,7,2026,supermercados grandes,2026-07-01
+10,ajo selecto,libra,162.42,7,2026,supermercados grandes,2026-07-01
+18,ajo selecto,04 cabeza,64.22,7,2026,supermercados grandes,2026-07-01
+22,ají cubanela,libra,58.78,7,2026,supermercados grandes,2026-07-01
+48,ají morrón,libra,75.79,7,2026,supermercados grandes,2026-07-01
+74,arroz selecto bisonó enriquecido,funda 10 libras,421.26,7,2026,supermercados grandes,2026-07-01
+49,arroz selecto marca blanca,funda 10 libras,333.74,7,2026,supermercados grandes,2026-07-01
+60,arroz selecto pimco premium,funda 10 libras,446.08,7,2026,supermercados grandes,2026-07-01
+51,avena americana,funda 590 g.,87.4,7,2026,supermercados grandes,2026-07-01
+17,avena quaker,funda 285 g,60.14,7,2026,supermercados grandes,2026-07-01
+21,azúcar blanca,funda 5 libras,182.36,7,2026,supermercados grandes,2026-07-01
+68,azúcar crema,funda 5 libras,160.38,7,2026,supermercados grandes,2026-07-01
+72,bacalao con espinas noruego,libra,267.75,7,2026,supermercados grandes,2026-07-01
+40,batata,libra,30.06,7,2026,supermercados grandes,2026-07-01
+43,berenjenas,libra,31.13,7,2026,supermercados grandes,2026-07-01
+13,carne de cerdo para guisar,libra,130.13,7,2026,supermercados grandes,2026-07-01
+44,cebolla blanca y/o amarilla,libra,50.54,7,2026,supermercados grandes,2026-07-01
+32,cebolla roja,libra,48.79,7,2026,supermercados grandes,2026-07-01
+29,chinola,libra,76.82,7,2026,supermercados grandes,2026-07-01
+76,chocolate embajador,caja 10 unid 26g.,117.08,7,2026,supermercados grandes,2026-07-01
+42,chuleta de cerdo fresca,libra,155.08,7,2026,supermercados grandes,2026-07-01
+5,costilla de cerdo,libra,197.76,7,2026,supermercados grandes,2026-07-01
+45,espaguetis milano,funda 400 g,40.66,7,2026,supermercados grandes,2026-07-01
+4,fresa,libra,201.5,7,2026,supermercados grandes,2026-07-01
+15,gandules verdes,libra,168.99,7,2026,supermercados grandes,2026-07-01
+53,guineo maduro,libra,20.3,7,2026,supermercados grandes,2026-07-01
+65,guineos verdes,libra,17.71,7,2026,supermercados grandes,2026-07-01
+20,habichuelas pintas giselle,funda 400 g,65.74,7,2026,supermercados grandes,2026-07-01
+26,habichuelas pintas sanjuaneras,funda 400 g,64.49,7,2026,supermercados grandes,2026-07-01
+50,habichuelas pintas sanjuaneras,funda 800 g,121.08,7,2026,supermercados grandes,2026-07-01
+27,habichuelas rojas sanjuaneras,funda 400 g,87.49,7,2026,supermercados grandes,2026-07-01
+63,habichuelas rojas sanjuaneras,funda 800 g,166.32,7,2026,supermercados grandes,2026-07-01
+33,harina de maíz mazorca,funda 14 oz,26.0,7,2026,supermercados grandes,2026-07-01
+24,harina de trigo blanquita,funda 907 g.,92.69,7,2026,supermercados grandes,2026-07-01
+69,harina de trigo milano,funda 907 g.,78.38,7,2026,supermercados grandes,2026-07-01
+75,huevos don papito,cartón 30 unidades,259.75,7,2026,supermercados grandes,2026-07-01
+7,huevos económicos,cartón 30 unidades,210.91,7,2026,supermercados grandes,2026-07-01
+3,huevos endy,cartón 30 unidades,259.32,7,2026,supermercados grandes,2026-07-01
+37,huevos marrones,cartón 12 unidades,153.15,7,2026,supermercados grandes,2026-07-01
+61,leche en polvo milex,funda 1500 g,1455.35,7,2026,supermercados grandes,2026-07-01
+77,leche en polvo milex,sobre 125 g,109.73,7,2026,supermercados grandes,2026-07-01
+64,leche en polvo milex instantánea,funda 800 g,831.65,7,2026,supermercados grandes,2026-07-01
+9,leche en polvo milex instantánea económica,funda 800 g,408.44,7,2026,supermercados grandes,2026-07-01
+62,leche en polvo milex kinder,funda 800 g,837.53,7,2026,supermercados grandes,2026-07-01
+78,leche en polvo nestógeno no.1,lata 900 g,898.45,7,2026,supermercados grandes,2026-07-01
+55,leche en polvo nido crecimiento,"funda, 325 g.",311.4,7,2026,supermercados grandes,2026-07-01
+39,leche en polvo similac no.1,lata 400 g.,808.32,7,2026,supermercados grandes,2026-07-01
+36,leche líquida entera parmalat,litro,85.01,7,2026,supermercados grandes,2026-07-01
+38,leche líquida la vaquita,litro,68.61,7,2026,supermercados grandes,2026-07-01
+58,leche líquida listamilk rica,litro,77.16,7,2026,supermercados grandes,2026-07-01
+52,leche líquida milex,litro,92.0,7,2026,supermercados grandes,2026-07-01
+35,lechosa hawaiana,libra,19.85,7,2026,supermercados grandes,2026-07-01
+30,limones persas,libra,54.46,7,2026,supermercados grandes,2026-07-01
+19,paleta de cerdo,libra,116.38,7,2026,supermercados grandes,2026-07-01
+23,pan sobao,funda 10 uds.,67.0,7,2026,supermercados grandes,2026-07-01
+56,papa blanca,libra,43.71,7,2026,supermercados grandes,2026-07-01
+54,pasta de tomate linda,lata 900 g,200.99,7,2026,supermercados grandes,2026-07-01
+25,plátano verde,unidad,19.57,7,2026,supermercados grandes,2026-07-01
+59,pollo fresco,libra,83.75,7,2026,supermercados grandes,2026-07-01
+8,queso amarillo,libra,271.07,7,2026,supermercados grandes,2026-07-01
+16,queso blanco de freír,libra,249.92,7,2026,supermercados grandes,2026-07-01
+28,repollo,unidad,104.0,7,2026,supermercados grandes,2026-07-01
+46,sal molida refrisal,envase 500 g.,47.3,7,2026,supermercados grandes,2026-07-01
+41,salami mallita induveca,1.47 libra,230.55,7,2026,supermercados grandes,2026-07-01
+71,sardina brunswick en aceite de soya,lata 106gr./ 95 g.,56.48,7,2026,supermercados grandes,2026-07-01
+66,sardina paco fish,lata7.6 oz/ 215g.,73.44,7,2026,supermercados grandes,2026-07-01
+67,sopita maggi,caja 12 unidades,101.99,7,2026,supermercados grandes,2026-07-01
+47,tilapia roja,libra,157.35,7,2026,supermercados grandes,2026-07-01
+34,tomate bugalu,libra,46.92,7,2026,supermercados grandes,2026-07-01
+79,tomate ensalada,libra,48.0,7,2026,supermercados grandes,2026-07-01
+57,vinagre constanza,envase 17.5 oz,33.66,7,2026,supermercados grandes,2026-07-01
+70,yuca,libra,41.43,7,2026,supermercados grandes,2026-07-01
+31,zanahoria,libra,29.64,7,2026,supermercados grandes,2026-07-01
+220,aceite de soya crisol,envase 16 oz,86.88,7,2026,supermercados pequeños,2026-07-01
+213,ajo selecto,libra,151.64,7,2026,supermercados pequeños,2026-07-01
+216,ají cubanela,libra,65.0,7,2026,supermercados pequeños,2026-07-01
+214,arenque con espinas,libra,213.14,7,2026,supermercados pequeños,2026-07-01
+221,avena quaker,funda 618 g,92.36,7,2026,supermercados pequeños,2026-07-01
+217,azúcar blanca,funda 5 libras,213.42,7,2026,supermercados pequeños,2026-07-01
+219,azúcar crema,funda 5 libras,178.85,7,2026,supermercados pequeños,2026-07-01
+229,carne de res no. 7,libra,229.49,7,2026,supermercados pequeños,2026-07-01
+234,cebolla roja,libra,58.21,7,2026,supermercados pequeños,2026-07-01
+233,chuleta ahumada corriente con hueso,libra,145.61,7,2026,supermercados pequeños,2026-07-01
+236,espaguetis milano,funda 400 g,39.42,7,2026,supermercados pequeños,2026-07-01
+239,guineos verdes,libra,20.19,7,2026,supermercados pequeños,2026-07-01
+237,habichuelas pintas sanjuaneras,funda 800 g,110.59,7,2026,supermercados pequeños,2026-07-01
+238,habichuelas roja sanjuaneras,funda 800 g,167.48,7,2026,supermercados pequeños,2026-07-01
+225,harina de maíz mazorca,funda 14 oz,25.16,7,2026,supermercados pequeños,2026-07-01
+231,leche líquida evaporada carnation,lata 312 ml,71.76,7,2026,supermercados pequeños,2026-07-01
+232,leche líquida listamilk rica,litro,80.28,7,2026,supermercados pequeños,2026-07-01
+218,margarina dorina,tarro 15 oz,158.55,7,2026,supermercados pequeños,2026-07-01
+222,margarina manicera,tarro 15 oz,109.35,7,2026,supermercados pequeños,2026-07-01
+228,pan de agua,funda 10 uds.,56.05,7,2026,supermercados pequeños,2026-07-01
+235,pasta de tomate la famosa,lata 8 g.,62.21,7,2026,supermercados pequeños,2026-07-01
+230,pasta de tomate victorina,lata 8 g.,61.89,7,2026,supermercados pequeños,2026-07-01
+227,plátano barahoneros,unidad,23.63,7,2026,supermercados pequeños,2026-07-01
+226,sardina de tomate paco fish en salsa de tomate,lata7.6 oz/ 215 g.,68.82,7,2026,supermercados pequeños,2026-07-01
+215,tomate ensalada,libra,43.61,7,2026,supermercados pequeños,2026-07-01
+223,yuca,libra,43.14,7,2026,supermercados pequeños,2026-07-01
+224,zanahoria,libra,34.38,7,2026,supermercados pequeños,2026-07-01
+469,aceite crisol,galón 64 oz,309.2,8,2026,almacenes,2026-08-01
+471,arroz selecto la garza,libra,45.5,8,2026,almacenes,2026-08-01
+477,arroz selecto pimco,libra,41.5,8,2026,almacenes,2026-08-01
+481,avena quaker,funda 618 g,92.62,8,2026,almacenes,2026-08-01
+475,azúcar crema,libra,35.04,8,2026,almacenes,2026-08-01
+479,café santo domingo,funda de 12 sobre,395.21,8,2026,almacenes,2026-08-01
+467,habichuelas rojas,libra,74.86,8,2026,almacenes,2026-08-01
+473,huevos económicos,cartón 30 unidades,185.6,8,2026,almacenes,2026-08-01
+480,maizena,caja 95 g,33.86,8,2026,almacenes,2026-08-01
+466,margarina manicera,tarro 15 oz,105.0,8,2026,almacenes,2026-08-01
+472,maíz la famosa sin coco,lata 15 oz,84.25,8,2026,almacenes,2026-08-01
+468,pasta de tomate victorina,lata 900 g,188.3,8,2026,almacenes,2026-08-01
+470,sal molida refrisal,envase 500 g.,38.0,8,2026,almacenes,2026-08-01
+476,sal molida refrisal,funda 454 g,15.58,8,2026,almacenes,2026-08-01
+478,salami mallita induveca,libra,148.95,8,2026,almacenes,2026-08-01
+482,sardina brunswick en aceite de soya,lata 106 g.,50.45,8,2026,almacenes,2026-08-01
+474,sardina paco fish roja en salsa de tomate,lata7.6 oz/ 215 g.,65.69,8,2026,almacenes,2026-08-01
+537,aceite de soya crisol,envase 64 oz,329.5,8,2026,colmados,2026-08-01
+561,aceite de soya crisol,envase 8 oz,55.6,8,2026,colmados,2026-08-01
+568,aceite de soya crisol,envase 16 oz,105.82,8,2026,colmados,2026-08-01
+567,agua planeta azul,envase 5 galones,108.78,8,2026,colmados,2026-08-01
+550,ajo super selecto,libra,164.09,8,2026,colmados,2026-08-01
+546,arroz selecto campo,libra,55.45,8,2026,colmados,2026-08-01
+570,azúcar blanca,libra,50.2,8,2026,colmados,2026-08-01
+542,azúcar crema,libra,39.34,8,2026,colmados,2026-08-01
+560,batata,libra,29.0,8,2026,colmados,2026-08-01
+564,café santo domingo,sobre,39.9,8,2026,colmados,2026-08-01
+555,chocolate embajador,unidad,14.62,8,2026,colmados,2026-08-01
+549,espaguetis milano,libra,49.15,8,2026,colmados,2026-08-01
+539,guandules la famosa sin coco,lata 15 oz,112.92,8,2026,colmados,2026-08-01
+557,guineo verde,unidad,7.62,8,2026,colmados,2026-08-01
+559,harina de maíz mazorca,libra,29.63,8,2026,colmados,2026-08-01
+556,huevos económico sin marca,unidad,7.59,8,2026,colmados,2026-08-01
+547,leche líquida evaporada carnation,lata 312 ml,85.42,8,2026,colmados,2026-08-01
+565,leche líquida evaporada carnation,lata 136 ml,59.78,8,2026,colmados,2026-08-01
+563,maíz la famosa sin coco,lata 15 oz,93.98,8,2026,colmados,2026-08-01
+558,pan sobao,unidad,7.48,8,2026,colmados,2026-08-01
+540,papa,libra,50.31,8,2026,colmados,2026-08-01
+543,pasta de tomate,lata 8 oz.,60.0,8,2026,colmados,2026-08-01
+551,plátano verde,unidad,28.09,8,2026,colmados,2026-08-01
+544,pollo fresco,libra,85.0,8,2026,colmados,2026-08-01
+536,queso amarillo,libra,216.98,8,2026,colmados,2026-08-01
+538,queso blanco de freír,libra,175.6,8,2026,colmados,2026-08-01
+562,sal molida refrisal,funda 454 g,17.14,8,2026,colmados,2026-08-01
+566,salami mallita induveca,libra,157.19,8,2026,colmados,2026-08-01
+545,sardina brunswick en aceite de soya,lata 106 gr./ 95 g.,55.0,8,2026,colmados,2026-08-01
+541,tomate ensalada,libra,54.48,8,2026,colmados,2026-08-01
+552,vinagre constanza,envase 17.5 oz,39.55,8,2026,colmados,2026-08-01
+554,yautía blanca,libra,88.89,8,2026,colmados,2026-08-01
+569,yuca,libra,42.64,8,2026,colmados,2026-08-01
+553,zanahoria,libra,46.03,8,2026,colmados,2026-08-01
+548,ñame,libra,86.0,8,2026,colmados,2026-08-01
+349,aguacate,unidad,39.29,8,2026,mercados,2026-08-01
+359,ají cubanela verde,libra,40.71,8,2026,mercados,2026-08-01
+351,ají gustoso verde,libra,190.0,8,2026,mercados,2026-08-01
+358,apio,libra,36.43,8,2026,mercados,2026-08-01
+387,arroz selecto,libra,36.86,8,2026,mercados,2026-08-01
+380,arroz superior,libra,34.0,8,2026,mercados,2026-08-01
+365,berenjenas morada,unidad,22.14,8,2026,mercados,2026-08-01
+371,brócolis,libra,55.71,8,2026,mercados,2026-08-01
+375,cebolla amarilla importada,libra,50.0,8,2026,mercados,2026-08-01
+388,cebolla roja,libra,52.0,8,2026,mercados,2026-08-01
+386,chuleta de cerdo ahumada,libra,127.86,8,2026,mercados,2026-08-01
+372,chuleta de cerdo fresca,libra,132.86,8,2026,mercados,2026-08-01
+355,coco seco,unidad,65.71,8,2026,mercados,2026-08-01
+370,coliflor,libra,55.71,8,2026,mercados,2026-08-01
+344,espinaca,paq. grande,158.57,8,2026,mercados,2026-08-01
+379,guineo verde,unidad,6.43,8,2026,mercados,2026-08-01
+381,habichuela blanca importada,libra,59.29,8,2026,mercados,2026-08-01
+352,lechosa grande,unidad,102.86,8,2026,mercados,2026-08-01
+350,lechosa mediana,unidad,67.14,8,2026,mercados,2026-08-01
+357,lechuga en hojas,libra,50.71,8,2026,mercados,2026-08-01
+346,lechuga repollada,libra,42.86,8,2026,mercados,2026-08-01
+390,limón criollo,docena,100.0,8,2026,mercados,2026-08-01
+376,melón cantaloupe mediano,unidad,68.75,8,2026,mercados,2026-08-01
+345,naranja agria,docena,222.86,8,2026,mercados,2026-08-01
+385,papa,libra,46.43,8,2026,mercados,2026-08-01
+378,pepino,unidad,22.14,8,2026,mercados,2026-08-01
+368,piña grande,unidad,111.43,8,2026,mercados,2026-08-01
+347,piña mediana,unidad,73.75,8,2026,mercados,2026-08-01
+373,plátano fhia - 20,unidad,10.67,8,2026,mercados,2026-08-01
+382,pollo fresco,libra,82.86,8,2026,mercados,2026-08-01
+353,puerro,paq. grande,132.86,8,2026,mercados,2026-08-01
+356,remolacha,libra,37.14,8,2026,mercados,2026-08-01
+360,repollo blanco,unidad,145.71,8,2026,mercados,2026-08-01
+361,res bola con hueso,libra,220.71,8,2026,mercados,2026-08-01
+362,res cadera con hueso,libra,220.71,8,2026,mercados,2026-08-01
+363,res rotí con hueso,libra,220.71,8,2026,mercados,2026-08-01
+343,sandía grande,unidad,283.33,8,2026,mercados,2026-08-01
+348,sandía pequeña,unidad,110.0,8,2026,mercados,2026-08-01
+366,tomate bugalú,libra,27.86,8,2026,mercados,2026-08-01
+354,tomate ensalada,libra,35.71,8,2026,mercados,2026-08-01
+384,vainita larga,libra,66.67,8,2026,mercados,2026-08-01
+374,yautía amarilla,libra,79.29,8,2026,mercados,2026-08-01
+389,yautía coco,libra,50.0,8,2026,mercados,2026-08-01
+383,yuca,libra,37.14,8,2026,mercados,2026-08-01
+364,zanahoria,libra,32.0,8,2026,mercados,2026-08-01
+377,zapote mediano,unidad,30.83,8,2026,mercados,2026-08-01
+369,ñame americano,libra,72.5,8,2026,mercados,2026-08-01
+367,ñame mina,libra,80.71,8,2026,mercados,2026-08-01
+143,aceite de oliva figaro,envase 250 ml,374.7,8,2026,supermercados grandes,2026-08-01
+116,aceite de oliva goya,envase 250 ml,373.99,8,2026,supermercados grandes,2026-08-01
+144,aceite de soya,envase 900 ml,129.23,8,2026,supermercados grandes,2026-08-01
+83,aceite de soya crisol,galón 64 oz,344.53,8,2026,supermercados grandes,2026-08-01
+145,aceite de soya crisol,envase 16 oz,93.82,8,2026,supermercados grandes,2026-08-01
+146,aceite de soya la joya,envase 16 oz,92.89,8,2026,supermercados grandes,2026-08-01
+88,agua,envase 5 litros,111.4,8,2026,supermercados grandes,2026-08-01
+97,ajo selecto,04 cabeza,62.07,8,2026,supermercados grandes,2026-08-01
+122,ají cubanela,libra,57.99,8,2026,supermercados grandes,2026-08-01
+130,ají morrón,libra,76.36,8,2026,supermercados grandes,2026-08-01
+127,arroz selecto campo,funda 10 libras,475.58,8,2026,supermercados grandes,2026-08-01
+124,arroz selecto la garza,funda 10 libras,469.82,8,2026,supermercados grandes,2026-08-01
+135,arroz selecto pimco premium,funda 10 libras,454.23,8,2026,supermercados grandes,2026-08-01
+94,avena americana,funda 590 g.,86.71,8,2026,supermercados grandes,2026-08-01
+108,avena quaker,funda 285 g,58.67,8,2026,supermercados grandes,2026-08-01
+103,azúcar blanca,funda 5 libras,181.21,8,2026,supermercados grandes,2026-08-01
+126,azúcar crema,funda 5 libras,159.71,8,2026,supermercados grandes,2026-08-01
+95,batata,libra,29.3,8,2026,supermercados grandes,2026-08-01
+125,berenjenas,libra,31.35,8,2026,supermercados grandes,2026-08-01
+115,café santo domingo,funda libra,414.93,8,2026,supermercados grandes,2026-08-01
+92,carne de cerdo para guisar,libra,131.99,8,2026,supermercados grandes,2026-08-01
+120,carne de res no. 7,libra,220.3,8,2026,supermercados grandes,2026-08-01
+113,carne molida de primera regular,libra,209.08,8,2026,supermercados grandes,2026-08-01
+93,cebolla blanca y/o amarilla,libra,48.93,8,2026,supermercados grandes,2026-08-01
+117,chuleta ahumada corriente con hueso,libra,132.42,8,2026,supermercados grandes,2026-08-01
+131,espaguetis milano,funda 400 g,41.98,8,2026,supermercados grandes,2026-08-01
+98,guineo maduro,libra,20.27,8,2026,supermercados grandes,2026-08-01
+96,guineos verdes,libra,17.48,8,2026,supermercados grandes,2026-08-01
+119,habichuelas pintas sanjuaneras,funda 800 g,121.54,8,2026,supermercados grandes,2026-08-01
+91,habichuelas rojas giselle,funda 400 g,83.48,8,2026,supermercados grandes,2026-08-01
+138,habichuelas rojas sanjuaneras,funda 800 g,166.09,8,2026,supermercados grandes,2026-08-01
+82,huevos don papito,cartón 30 unidades,259.74,8,2026,supermercados grandes,2026-08-01
+86,huevos marrones,cartón 12 unidades,143.65,8,2026,supermercados grandes,2026-08-01
+118,leche en polvo alacta plus,lata 800 g,1190.43,8,2026,supermercados grandes,2026-08-01
+101,leche en polvo milex,"funda, 2,000 g.",1930.43,8,2026,supermercados grandes,2026-08-01
+106,leche en polvo milex,"funda, 1,000 g.",931.08,8,2026,supermercados grandes,2026-08-01
+132,leche en polvo milex,sobre 125 g,109.55,8,2026,supermercados grandes,2026-08-01
+142,leche en polvo milex,funda 1500 g,1455.17,8,2026,supermercados grandes,2026-08-01
+149,leche en polvo milex instantánea,funda 800 g,834.24,8,2026,supermercados grandes,2026-08-01
+81,leche en polvo milex instantánea económica,funda 800 g,384.32,8,2026,supermercados grandes,2026-08-01
+121,leche en polvo nido crecimiento,funda 2200 g,1659.7,8,2026,supermercados grandes,2026-08-01
+123,leche en polvo nido crecimiento,funda 800 g,775.99,8,2026,supermercados grandes,2026-08-01
+128,leche en polvo nido crecimiento,"funda, 325 g.",310.82,8,2026,supermercados grandes,2026-08-01
+80,leche en polvo similac no.1,lata 400 g.,788.13,8,2026,supermercados grandes,2026-08-01
+129,leche líquida entera parmalat,litro,85.01,8,2026,supermercados grandes,2026-08-01
+140,leche líquida evaporada carnation,lata 290 ml,62.26,8,2026,supermercados grandes,2026-08-01
+100,leche líquida la vaquita,litro,69.01,8,2026,supermercados grandes,2026-08-01
+110,leche líquida listamilk rica,litro,77.37,8,2026,supermercados grandes,2026-08-01
+85,margarina dorina,tarro 15 oz,153.92,8,2026,supermercados grandes,2026-08-01
+102,paleta de cerdo,libra,115.5,8,2026,supermercados grandes,2026-08-01
+90,paleta de res,libra,219.89,8,2026,supermercados grandes,2026-08-01
+141,pan integral lumijor,funda 19 oz (550g),137.32,8,2026,supermercados grandes,2026-08-01
+148,pasta de tomate la famosa,lata 8 g.,64.21,8,2026,supermercados grandes,2026-08-01
+104,pasta de tomate linda,lata 900 g,200.24,8,2026,supermercados grandes,2026-08-01
+99,pasta de tomate victorina,lata 900 g,198.53,8,2026,supermercados grandes,2026-08-01
+87,pierna de cerdo,libra,129.61,8,2026,supermercados grandes,2026-08-01
+107,piña,unidad,107.46,8,2026,supermercados grandes,2026-08-01
+109,pollo fresco,libra,83.6,8,2026,supermercados grandes,2026-08-01
+133,pollo procesado fresco cibao,libra,84.24,8,2026,supermercados grandes,2026-08-01
+147,pollo procesado fresco don pollo,libra,84.24,8,2026,supermercados grandes,2026-08-01
+84,queso amarillo,libra,277.31,8,2026,supermercados grandes,2026-08-01
+111,repollo,unidad,110.0,8,2026,supermercados grandes,2026-08-01
+139,sal molida refrisal,envase 500 g.,47.3,8,2026,supermercados grandes,2026-08-01
+137,salami super especial sosua,1.5 libra,197.6,8,2026,supermercados grandes,2026-08-01
+105,sardina brunswick en aceite de soya,lata 106gr./ 95 g.,56.39,8,2026,supermercados grandes,2026-08-01
+136,sardina paco fish,lata7.6 oz/ 215g.,73.09,8,2026,supermercados grandes,2026-08-01
+114,tilapia roja,libra,156.46,8,2026,supermercados grandes,2026-08-01
+150,tomate bugalu,libra,47.14,8,2026,supermercados grandes,2026-08-01
+112,tomate ensalada,libra,48.36,8,2026,supermercados grandes,2026-08-01
+134,yautía blanca,libra,79.62,8,2026,supermercados grandes,2026-08-01
+89,ñame,libra,94.33,8,2026,supermercados grandes,2026-08-01
+262,aceite de soya crisol,envase 16 oz,89.13,8,2026,supermercados pequeños,2026-08-01
+243,ajo selecto,libra,151.0,8,2026,supermercados pequeños,2026-08-01
+245,ají cubanela,libra,56.07,8,2026,supermercados pequeños,2026-08-01
+261,ají morrón,libra,76.57,8,2026,supermercados pequeños,2026-08-01
+265,arenque con espinas,libra,215.78,8,2026,supermercados pequeños,2026-08-01
+273,arroz selecto campo,libra,52.59,8,2026,supermercados pequeños,2026-08-01
+268,arroz selecto linea blanca,funda 10 libras,371.12,8,2026,supermercados pequeños,2026-08-01
+255,avena quaker,funda 285 g,59.77,8,2026,supermercados pequeños,2026-08-01
+247,azúcar blanca,funda 5 libras,215.01,8,2026,supermercados pequeños,2026-08-01
+244,azúcar crema,funda 5 libras,175.17,8,2026,supermercados pequeños,2026-08-01
+256,batata,libra,31.22,8,2026,supermercados pequeños,2026-08-01
+274,carne de cerdo para guisar,libra,138.75,8,2026,supermercados pequeños,2026-08-01
+242,carne de res no. 7,libra,221.59,8,2026,supermercados pequeños,2026-08-01
+260,cebolla roja,libra,60.07,8,2026,supermercados pequeños,2026-08-01
+250,chocolate embajador,caja 10 uds. / 26 g.,116.44,8,2026,supermercados pequeños,2026-08-01
+241,gandules verdes,libra,202.8,8,2026,supermercados pequeños,2026-08-01
+271,guineos verdes,libra,20.19,8,2026,supermercados pequeños,2026-08-01
+249,habichuelas roja linea blanca,funda 800 g,149.33,8,2026,supermercados pequeños,2026-08-01
+240,habichuelas roja sanjuaneras,funda 800 g,167.48,8,2026,supermercados pequeños,2026-08-01
+270,harina de maíz mazorca,funda 14 oz,25.28,8,2026,supermercados pequeños,2026-08-01
+248,huevos económicos,cartón 30 unidades,213.06,8,2026,supermercados pequeños,2026-08-01
+267,leche líquida evaporada carnation,lata 312 ml,71.72,8,2026,supermercados pequeños,2026-08-01
+246,margarina dorina,tarro 15 oz,155.5,8,2026,supermercados pequeños,2026-08-01
+251,margarina manicera,tarro 15 oz,108.16,8,2026,supermercados pequeños,2026-08-01
+253,pan de agua,funda 10 uds.,55.38,8,2026,supermercados pequeños,2026-08-01
+266,pan sobao,funda 10 uds.,66.71,8,2026,supermercados pequeños,2026-08-01
+275,pasta de tomate la famosa,lata 8 g.,63.07,8,2026,supermercados pequeños,2026-08-01
+258,sal molida refrisal,funda 454 g,16.33,8,2026,supermercados pequeños,2026-08-01
+269,sal molida refrisal,envase 500 g.,43.63,8,2026,supermercados pequeños,2026-08-01
+272,salami mallita induveca,1.47 libra,233.22,8,2026,supermercados pequeños,2026-08-01
+263,sardina brunswick en aceite de soya,lata 106gr./ 95 g.,48.11,8,2026,supermercados pequeños,2026-08-01
+257,tomate ensalada,libra,46.93,8,2026,supermercados pequeños,2026-08-01
+259,vinagre constanza,envase 17.5 oz,31.41,8,2026,supermercados pequeños,2026-08-01
+254,yautía blanca,libra,90.68,8,2026,supermercados pequeños,2026-08-01
+252,zanahoria,libra,35.0,8,2026,supermercados pequeños,2026-08-01
+264,ñame,libra,90.66,8,2026,supermercados pequeños,2026-08-01
+487,ajo super selecto,libra,141.25,9,2026,almacenes,2026-09-01
+504,arenque con espinas,libra,196.25,9,2026,almacenes,2026-09-01
+511,arroz campo,libra,50.68,9,2026,almacenes,2026-09-01
+496,arroz selecto la garza,libra,42.93,9,2026,almacenes,2026-09-01
+497,arroz selecto pimco,libra,40.85,9,2026,almacenes,2026-09-01
+505,avena quaker,funda 618 g,92.4,9,2026,almacenes,2026-09-01
+498,azúcar blanca,libra,42.2,9,2026,almacenes,2026-09-01
+500,azúcar crema,libra,33.92,9,2026,almacenes,2026-09-01
+506,bacalao con espinas noruego,libra,282.92,9,2026,almacenes,2026-09-01
+499,cebolla roja,libra,55.6,9,2026,almacenes,2026-09-01
+489,chocolate embajdor,caja 10 unidad,112.4,9,2026,almacenes,2026-09-01
+493,espaguetis milano,funda 400 g,42.68,9,2026,almacenes,2026-09-01
+502,habichuelas blancas,libra,62.89,9,2026,almacenes,2026-09-01
+510,harina blanca trigo,libra,29.55,9,2026,almacenes,2026-09-01
+503,harina de maíz mazorca,funda 14 oz,26.04,9,2026,almacenes,2026-09-01
+488,leche líquida evaporada carnation,lata 312 ml,71.96,9,2026,almacenes,2026-09-01
+501,leche líquida evaporada carnation,lata 136 ml,59.06,9,2026,almacenes,2026-09-01
+491,leche líquida listamilk,litro,85.2,9,2026,almacenes,2026-09-01
+507,margarina dorina,tarro 15 oz,156.25,9,2026,almacenes,2026-09-01
+485,margarina manicera,tarro 15 oz,102.35,9,2026,almacenes,2026-09-01
+484,queso amarillo,libra,179.44,9,2026,almacenes,2026-09-01
+483,queso blanco,libra,144.5,9,2026,almacenes,2026-09-01
+508,sal molida refrisal,envase 500 g.,38.0,9,2026,almacenes,2026-09-01
+490,salami chef,libra,141.92,9,2026,almacenes,2026-09-01
+486,salami mallita induveca,libra,141.92,9,2026,almacenes,2026-09-01
+494,sardina brunswick en aceite de soya,lata 106 g.,48.0,9,2026,almacenes,2026-09-01
+495,sardina paco fish roja en salsa de tomate,lata7.6 oz/ 215 g.,65.23,9,2026,almacenes,2026-09-01
+509,sobre de sopa maggi,unidad,37.39,9,2026,almacenes,2026-09-01
+492,vinagre constanza,envase 17.5 oz,34.2,9,2026,almacenes,2026-09-01
+579,aceite de soya crisol,envase 8 oz,55.2,9,2026,colmados,2026-09-01
+593,agua planeta azul,envase 5 galones,110.06,9,2026,colmados,2026-09-01
+573,ajo super selecto,libra,171.22,9,2026,colmados,2026-09-01
+584,arroz al granel,libra,40.58,9,2026,colmados,2026-09-01
+572,auyama,libra,64.05,9,2026,colmados,2026-09-01
+580,azúcar blanca,libra,50.63,9,2026,colmados,2026-09-01
+596,café santo domingo,sobre,39.9,9,2026,colmados,2026-09-01
+575,cebolla roja,libra,62.35,9,2026,colmados,2026-09-01
+585,chocolate embajador,unidad,14.57,9,2026,colmados,2026-09-01
+589,chuleta ahumada,libra,150.67,9,2026,colmados,2026-09-01
+600,espaguetis milano,libra,50.31,9,2026,colmados,2026-09-01
+587,guandules la famosa sin coco,lata 15 oz,117.45,9,2026,colmados,2026-09-01
+582,habichuelas pintas,libra,65.0,9,2026,colmados,2026-09-01
+592,habichuelas rojas,libra,84.29,9,2026,colmados,2026-09-01
+598,leche en polvo milex,sobre 125 g,100.0,9,2026,colmados,2026-09-01
+591,leche líquida evaporada carnation,lata 312 ml,85.31,9,2026,colmados,2026-09-01
+597,leche líquida evaporada carnation,lata 136 ml,60.21,9,2026,colmados,2026-09-01
+576,maíz la famosa sin coco,lata 15 oz,95.2,9,2026,colmados,2026-09-01
+583,pan de agua,unidad,7.64,9,2026,colmados,2026-09-01
+590,pasta de tomate,lata 8 oz.,61.94,9,2026,colmados,2026-09-01
+594,pasta de tomate victorina,sobre 57 g.,16.84,9,2026,colmados,2026-09-01
+588,pollo fresco,libra,86.73,9,2026,colmados,2026-09-01
+571,queso blanco de freír,libra,179.32,9,2026,colmados,2026-09-01
+586,sardina brunswick en aceite de soya,lata 106 gr./ 95 g.,56.1,9,2026,colmados,2026-09-01
+595,sardina paco fish en salsa de tomate,lata 7.06 oz /215 gr.,72.77,9,2026,colmados,2026-09-01
+599,sopita maggi,unidad,9.73,9,2026,colmados,2026-09-01
+574,tomate ensalada,libra,49.57,9,2026,colmados,2026-09-01
+578,vinagre constanza,envase 17.5 oz,39.9,9,2026,colmados,2026-09-01
+581,yuca,libra,41.48,9,2026,colmados,2026-09-01
+577,ñame,libra,75.0,9,2026,colmados,2026-09-01
+397,ajo primera,libra,127.14,9,2026,mercados,2026-09-01
+421,ají cubanela verde,libra,38.57,9,2026,mercados,2026-09-01
+393,ají gustoso verde,libra,180.0,9,2026,mercados,2026-09-01
+403,ají morrón,libra,66.43,9,2026,mercados,2026-09-01
+418,arroz selecto,libra,36.43,9,2026,mercados,2026-09-01
+419,arroz superior,libra,34.17,9,2026,mercados,2026-09-01
+423,cebolla amarilla importada,libra,52.14,9,2026,mercados,2026-09-01
+422,cebolla roja,libra,54.29,9,2026,mercados,2026-09-01
+396,coco seco,unidad,65.71,9,2026,mercados,2026-09-01
+392,espinaca,paq. grande,167.86,9,2026,mercados,2026-09-01
+410,habichuela blanca importada,libra,58.57,9,2026,mercados,2026-09-01
+412,habichuela yacomelo,libra,70.0,9,2026,mercados,2026-09-01
+401,lechosa mediana,unidad,79.0,9,2026,mercados,2026-09-01
+408,lechosa pequeña,unidad,54.17,9,2026,mercados,2026-09-01
+405,lechuga en hojas,libra,43.57,9,2026,mercados,2026-09-01
+406,lechuga repollada,libra,36.43,9,2026,mercados,2026-09-01
+426,limón criollo,docena,100.0,9,2026,mercados,2026-09-01
+415,melón cantaloupe grande,unidad,113.57,9,2026,mercados,2026-09-01
+398,naranja agria,docena,180.0,9,2026,mercados,2026-09-01
+399,piña mediana,unidad,78.57,9,2026,mercados,2026-09-01
+417,pollo fresco,libra,81.14,9,2026,mercados,2026-09-01
+424,puerro,paq. grande,132.86,9,2026,mercados,2026-09-01
+416,remolacha,libra,32.86,9,2026,mercados,2026-09-01
+400,res bola con hueso,libra,223.57,9,2026,mercados,2026-09-01
+394,res cadera con hueso,libra,220.0,9,2026,mercados,2026-09-01
+420,res pecho con hueso,libra,160.71,9,2026,mercados,2026-09-01
+395,res rotí con hueso,libra,220.0,9,2026,mercados,2026-09-01
+411,tomate ensalada,libra,39.29,9,2026,mercados,2026-09-01
+413,vainita larga,libra,67.14,9,2026,mercados,2026-09-01
+391,verdurita,paq. grande,97.14,9,2026,mercados,2026-09-01
+409,yautía coco,libra,47.14,9,2026,mercados,2026-09-01
+425,yuca,libra,35.71,9,2026,mercados,2026-09-01
+404,zanahoria,libra,33.57,9,2026,mercados,2026-09-01
+402,zapote grande,unidad,50.0,9,2026,mercados,2026-09-01
+407,zapote mediano,unidad,29.17,9,2026,mercados,2026-09-01
+414,ñame mina,libra,81.43,9,2026,mercados,2026-09-01
+159,aceite de oliva goya,envase 250 ml,375.42,9,2026,supermercados grandes,2026-09-01
+157,aceite de soya crisol,galón 64 oz,339.26,9,2026,supermercados grandes,2026-09-01
+189,aceite de soya la joya,envase 16 oz,92.25,9,2026,supermercados grandes,2026-09-01
+163,ají morrón,libra,74.21,9,2026,supermercados grandes,2026-09-01
+153,arenque con espinas,libra,186.9,9,2026,supermercados grandes,2026-09-01
+170,auyama,libra,36.18,9,2026,supermercados grandes,2026-09-01
+197,avena americana,funda 590 g.,86.17,9,2026,supermercados grandes,2026-09-01
+200,avena quaker,funda 285 g,59.43,9,2026,supermercados grandes,2026-09-01
+176,azúcar crema,funda 5 libras,158.93,9,2026,supermercados grandes,2026-09-01
+178,café santo domingo,funda libra,414.64,9,2026,supermercados grandes,2026-09-01
+181,café santo domingo,funda 12 sobre 28.35 g.,395.31,9,2026,supermercados grandes,2026-09-01
+165,carne de cerdo para guisar,libra,126.49,9,2026,supermercados grandes,2026-09-01
+199,carne de res no. 7,libra,220.3,9,2026,supermercados grandes,2026-09-01
+186,cebolla blanca y/o amarilla,libra,49.93,9,2026,supermercados grandes,2026-09-01
+180,costilla de cerdo,libra,196.57,9,2026,supermercados grandes,2026-09-01
+173,espaguetis milano,funda 400 g,41.52,9,2026,supermercados grandes,2026-09-01
+152,fresa,libra,235.5,9,2026,supermercados grandes,2026-09-01
+155,habichuelas pintas linea blanca,funda 800 g,86.8,9,2026,supermercados grandes,2026-09-01
+190,habichuelas pintas sanjuaneras,funda 800 g,120.84,9,2026,supermercados grandes,2026-09-01
+212,habichuelas rojas giselle,funda 400 g,84.18,9,2026,supermercados grandes,2026-09-01
+160,habichuelas rojas linea blanca,funda 800 g,131.88,9,2026,supermercados grandes,2026-09-01
+167,habichuelas rojas sanjuaneras,funda 800 g,164.09,9,2026,supermercados grandes,2026-09-01
+172,harina de maíz mazorca,funda 14 oz,26.29,9,2026,supermercados grandes,2026-09-01
+201,harina de trigo milano,funda 907 g.,78.44,9,2026,supermercados grandes,2026-09-01
+161,huevos endy,cartón 30 unidades,268.49,9,2026,supermercados grandes,2026-09-01
+191,huevos marrones,cartón 12 unidades,155.11,9,2026,supermercados grandes,2026-09-01
+184,leche en polvo alacta plus,lata 800 g,1188.49,9,2026,supermercados grandes,2026-09-01
+174,leche en polvo baby m1,lata 400 g.,429.89,9,2026,supermercados grandes,2026-09-01
+192,leche en polvo baby m1,lata 900 g,926.39,9,2026,supermercados grandes,2026-09-01
+210,leche en polvo kanny instantánea,funda 1500 g,1167.25,9,2026,supermercados grandes,2026-09-01
+196,leche en polvo m 1 gold,lata 800 g,1483.69,9,2026,supermercados grandes,2026-09-01
+188,leche en polvo milex,"funda, 1,000 g.",929.74,9,2026,supermercados grandes,2026-09-01
+207,leche en polvo milex,funda 1500 g,1461.9,9,2026,supermercados grandes,2026-09-01
+208,leche en polvo milex,funda 360 g.,371.91,9,2026,supermercados grandes,2026-09-01
+151,leche en polvo milex instantánea,funda 800 g,736.88,9,2026,supermercados grandes,2026-09-01
+206,leche en polvo milex kinder,funda 800 g,833.82,9,2026,supermercados grandes,2026-09-01
+158,leche en polvo nestógeno no.1,lata 400 g.,433.87,9,2026,supermercados grandes,2026-09-01
+209,leche en polvo nestógeno no.1,lata 900 g,892.22,9,2026,supermercados grandes,2026-09-01
+175,leche en polvo nido crecimiento,funda 2200 g,1622.35,9,2026,supermercados grandes,2026-09-01
+195,leche en polvo nido crecimiento,funda 800 g,765.26,9,2026,supermercados grandes,2026-09-01
+179,leche en polvo rica,funda 2200 g,1256.19,9,2026,supermercados grandes,2026-09-01
+211,leche en polvo rica,funda 1500 g,896.72,9,2026,supermercados grandes,2026-09-01
+187,leche líquida entera parmalat,litro,84.78,9,2026,supermercados grandes,2026-09-01
+198,leche líquida evaporada carnation,lata 290 ml,61.99,9,2026,supermercados grandes,2026-09-01
+193,manzana roja,libra,83.92,9,2026,supermercados grandes,2026-09-01
+162,margarina dorina,tarro 15 oz,149.0,9,2026,supermercados grandes,2026-09-01
+166,margarina manicera,tarro 15 oz,108.58,9,2026,supermercados grandes,2026-09-01
+185,pan blanco lumijor,18.5 oz (525g),118.11,9,2026,supermercados grandes,2026-09-01
+171,pan de agua,funda 10 uds.,54.69,9,2026,supermercados grandes,2026-09-01
+177,pan sobao,funda 10 uds.,69.52,9,2026,supermercados grandes,2026-09-01
+156,papa blanca,libra,44.79,9,2026,supermercados grandes,2026-09-01
+203,pasta de tomate la famosa,lata 8 g.,64.21,9,2026,supermercados grandes,2026-09-01
+202,pasta de tomate linda,lata 900 g,201.49,9,2026,supermercados grandes,2026-09-01
+194,pasta de tomate victorina,lata 8 g.,59.53,9,2026,supermercados grandes,2026-09-01
+182,plátanos verde,unidad,20.14,9,2026,supermercados grandes,2026-09-01
+164,queso amarillo,libra,274.71,9,2026,supermercados grandes,2026-09-01
+154,queso blanco de freír,libra,255.86,9,2026,supermercados grandes,2026-09-01
+168,repollo,unidad,105.83,9,2026,supermercados grandes,2026-09-01
+205,sardina brunswick en aceite de soya,lata 106gr./ 95 g.,57.28,9,2026,supermercados grandes,2026-09-01
+169,tilapia roja,libra,156.36,9,2026,supermercados grandes,2026-09-01
+204,vinagre constanza,envase 17.5 oz,33.99,9,2026,supermercados grandes,2026-09-01
+183,yuca,libra,40.57,9,2026,supermercados grandes,2026-09-01
+284,ají cubanela,libra,52.43,9,2026,supermercados pequeños,2026-09-01
+282,arenque con espinas,libra,215.24,9,2026,supermercados pequeños,2026-09-01
+278,arroz selecto linea blanca,funda 10 libras,367.35,9,2026,supermercados pequeños,2026-09-01
+291,avena quaker,funda 618 g,94.35,9,2026,supermercados pequeños,2026-09-01
+296,avena quaker,funda 285 g,59.69,9,2026,supermercados pequeños,2026-09-01
+292,azúcar crema,funda 5 libras,178.95,9,2026,supermercados pequeños,2026-09-01
+277,carne de cerdo para guisar,libra,136.66,9,2026,supermercados pequeños,2026-09-01
+297,carne de res no. 7,libra,223.41,9,2026,supermercados pequeños,2026-09-01
+287,cebolla roja,libra,61.0,9,2026,supermercados pequeños,2026-09-01
+295,chocolate embajador,caja 10 uds. / 26 g.,117.94,9,2026,supermercados pequeños,2026-09-01
+289,chuleta ahumada corriente con hueso,libra,144.66,9,2026,supermercados pequeños,2026-09-01
+290,espaguetis milano,funda 400 g,39.84,9,2026,supermercados pequeños,2026-09-01
+301,guineos verdes,libra,20.19,9,2026,supermercados pequeños,2026-09-01
+276,habichuelas pinta linea blanca,funda 800 g,92.71,9,2026,supermercados pequeños,2026-09-01
+279,habichuelas roja linea blanca,funda 800 g,145.84,9,2026,supermercados pequeños,2026-09-01
+298,habichuelas roja sanjuaneras,funda 800 g,167.48,9,2026,supermercados pequeños,2026-09-01
+283,harina de maíz mazorca,funda 14 oz,24.63,9,2026,supermercados pequeños,2026-09-01
+294,huevos económicos,cartón 30 unidades,218.92,9,2026,supermercados pequeños,2026-09-01
+300,leche líquida evaporada carnation,lata 312 ml,72.53,9,2026,supermercados pequeños,2026-09-01
+293,margarina manicera,tarro 15 oz,109.83,9,2026,supermercados pequeños,2026-09-01
+281,papa blanca,libra,48.57,9,2026,supermercados pequeños,2026-09-01
+288,pasta de tomate la famosa,lata 8 g.,62.63,9,2026,supermercados pequeños,2026-09-01
+280,salami mallita induveca,1.47 libra,229.85,9,2026,supermercados pequeños,2026-09-01
+285,sopita maggi,caja 12 unidades,99.19,9,2026,supermercados pequeños,2026-09-01
+299,vinagre constanza,envase 17.5 oz,31.3,9,2026,supermercados pequeños,2026-09-01
+286,ñame,libra,89.23,9,2026,supermercados pequeños,2026-09-01
