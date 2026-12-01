@@ -75,6 +75,7 @@ Proyecto Python SIC/
 ├── Imagenes/            # Gráficos en PNG (los genera AhorraRD_visualizacion.ipynb)
 ├── limpieza_datasets.ipynb
 ├── AhorraRD_visualizacion.ipynb
+├── funciones.py
 ├── tkit.py
 └── README.md
 ```
