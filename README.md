@@ -63,7 +63,7 @@ El gasto pesa distinto según el ingreso. En octubre de 2026 la canasta del quin
 
 Ingresos por sector. Los empleados del Estado tienen el mayor ingreso por hora y el servicio doméstico el menor.
 
-Ahorro por establecimiento. Al comparar un mismo producto y presentación entre tipos de tienda se ve dónde sale más barato comprar. Solo algunos productos (por ejemplo, la cebolla roja por libra) tienen precio en los cinco tipos de establecimiento, así que la comparación se limita a esos casos.
+Ahorro por establecimiento. Al comparar un mismo producto y presentación entre tipos de tienda se ve dónde sale más barato comprar. Solo algunos productos (por ejemplo, la cebolla roja por libra) tienen precio en los cinco tipos de establecimiento.
 
 ## Estructura del proyecto
 
