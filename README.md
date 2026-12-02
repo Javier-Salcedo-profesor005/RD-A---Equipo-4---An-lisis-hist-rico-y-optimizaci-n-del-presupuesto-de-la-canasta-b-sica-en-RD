@@ -40,7 +40,6 @@ Desarrollar una herramienta en Python que analice y compare datos reales sobre e
 | numpy            | Apoyo en posiciones de barras de los gráficos |
 | pathlib          | Manejo de rutas de archivos                   |
 | Jupyter Notebook | Limpieza y visualización (`.ipynb`)           |
-| Tkinter          | Interfaz gráfica                              |
 
 ## Datasets
 
@@ -75,8 +74,6 @@ Proyecto Python SIC/
 ├── Imagenes/            # Gráficos en PNG (los genera AhorraRD_visualizacion.ipynb)
 ├── limpieza_datasets.ipynb
 ├── AhorraRD_visualizacion.ipynb
-├── funciones.py
-├── tkit.py
 └── README.md
 ```
 
@@ -90,4 +87,3 @@ Proyecto Python SIC/
 3. Abrir una terminal en la carpeta del proyecto y ejecutar `jupyter notebook`.
 4. Ejecutar `limpieza_datasets.ipynb`. Esto crea los CSV limpios en `Datasets/Procesados/`.
 5. Ejecutar `AhorraRD_visualizacion.ipynb`. Esto crea la carpeta `Imagenes/` y guarda ahí cada gráfico en PNG.
-6. La interfaz en Tkinter se ejecutará con `python tkit.py`.
